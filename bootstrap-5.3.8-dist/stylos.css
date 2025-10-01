@@ -1,0 +1,46 @@
+
+        .card-title-bg {
+            background-color: rgba(0, 0, 0, 0.3); 
+            display: inline;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+
+        
+        .footer-bg {
+            background-color: #5d0f28; 
+            color: white;
+        }
+
+        
+        .testimonio-card {
+            min-height: 150px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }.bg-custom-red {
+            background-color: #5d0f28; 
+            color: white;
+        }
+
+        
+        .card-destino {
+            height: 200px; 
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+            overflow: hidden; 
+            position: relative;
+            color: white;
+            padding: 1rem;
+        }
+
+        
+        .bg-cartagena { background-color: #FFC0CB; } 
+        .bg-bogota { background-color: #008080; } 
+        .bg-eje { background-color: #5d0f28; } 
+        .bg-amazonas { background-color: #704214; } 
+        .bg-islas { background-color: #90EE90; } 
+        .bg-primavera { background-color: #FFA500; }
